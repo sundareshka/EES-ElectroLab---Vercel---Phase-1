@@ -443,6 +443,8 @@ main {
 .canvas-wrap {
   height: 430px;
   position: relative;
+  /* Keep depth-ranked 3D HTML labels below application overlays. */
+  isolation: isolate;
   background: #e7eeea;
 }
 .canvas-wrap canvas {
